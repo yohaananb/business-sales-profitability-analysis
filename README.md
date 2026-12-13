@@ -37,6 +37,8 @@ An end-to-end analysis in Excel of 1,000 sales transactions from 2023: data clea
 | 20–25% | –16.8% |
 | 25–30% | –24.7% |
 
+![Profit margin by discount level](images/margin_by_discount.png)
+
 **3. The problem is company-wide, not limited to one segment.**
 All 4 product categories, all 4 regions, both sales channels and both customer types have negative margins, from –5.6% to –8.1%.
 
